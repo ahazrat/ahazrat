@@ -11,5 +11,3 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with React Native
 - 💬 Ask me about economics
 - 📫 How to reach me: Pull Request
-- 😄 Pronouns: (anarcho/capitalist)
-- ⚡ Fun fact: Taxation is Theft

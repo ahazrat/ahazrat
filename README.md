@@ -5,8 +5,8 @@
 Here are some ideas to get you started:
 -->
 
-- 🔭 I’m currently working on User Forecasting @ Atlassian
-- 🌱 I’m currently learning MLOps with Databricks and MLFlow
+- 🔭 I’m currently working on building data platforms on GCP and Snowflake
+- 🌱 I’m currently deep in MCP/agentic tooling
 - 👯 I’m looking to collaborate on a new marketplace application
 - 🤔 I’m looking for help with React Native
 - 💬 Ask me about economics

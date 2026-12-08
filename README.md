@@ -35,6 +35,7 @@
 | Project | What it shows |
 |---|---|
 | [**hipaa-gcp-reference-demo**](https://github.com/ahazrat/hipaa-gcp-reference-demo) | Terraform project-per-tenant module, default-deny Firestore rules, checksummed schema-versioned exports, Stripe invoicing with PDF. Reference code with tests, not run against live cloud accounts. |
+| [**business-mcp-demo**](https://github.com/ahazrat/business-mcp-demo) | Read-only MCP server for AI agents: search-first tool catalog, SQL guard that blocks writes, synthetic data, 18 tests. |
 | [**safety-net**](https://github.com/ahazrat/safety-net) | Full-stack marketplace for civil services: React Native, TypeScript, Firebase. [Live demo](https://safety-net-2022.web.app). |
 | [**boring-tunnels-visualizer**](https://github.com/ahazrat/boring-tunnels-visualizer) | Interactive 3D static web app of Vegas Loop and multi-city tunnel routes. |
 | [**mars-direct**](https://github.com/ahazrat/mars-direct) | Simulation of a Mars approach using the Hohmann transfer orbit. |
